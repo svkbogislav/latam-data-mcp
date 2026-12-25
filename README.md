@@ -6,6 +6,8 @@
 
 # LatAm Data MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-svkbogislav-latam-data-mcp-509c8c9c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-svkbogislav-latam-data-mcp-509c8c9c)
+
 An MCP server that gives agents reliable access to LatAm data that is
 otherwise scattered, undocumented, or Spanish-only: tax-ID validation
 for 12 countries, live economic indicators, exchange rates (including
